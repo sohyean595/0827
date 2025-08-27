@@ -1,0 +1,135 @@
+@charset "UTF-8";
+:root {
+    --point-color: #2c7afd;
+    --line-color: #abbad3;
+}
+
+body {font-family: "GmarketSans", sans-serif; font-size: 1.6rem; color: #000; line-height: 1.5;}
+
+#wrap {background: #fff; overflow-x: hidden; padding: 100px 20px;}
+
+.inner {max-width: 1200px; padding: 100px 20px; margin: 0 auto;}
+
+/* 공통 */
+/* 필드셋 패딩 */
+fieldset {padding: 25px 0;}
+
+h3 {font-weight: 400; font-size: 1.8rem;}
+
+@media (max-width:800px) {
+    fieldset {padding: 15px 0;}
+    h2 {font-size: 2.2rem;}
+    h3 {font-weight: 400; font-size: 1.6rem;}
+}
+
+
+/* 머리 텍스트 */
+.request_txt {padding-bottom: 30px;}
+.request_txt h1 {font-size: 4rem; color: var(--point-color);}
+.request_txt h1+p {color: #999;}
+
+@media (max-width:800px) {
+.request_txt {padding-bottom: 20px;}
+.request_txt h1 {font-size: 3rem; }  
+.request_txt h1+p {font-size: 1.4rem;}
+}
+
+/* 리퀘스트 폼 머리 바닥 라인 */
+.request_data {padding: 50px; border-top:1px solid #ccc ;  border-bottom: 1px solid #ccc;}
+
+@media (max-width:800px) {
+.request_data {padding: 25px;}
+}
+
+
+/* --------------프로젝트 분야 */
+.form_01 ul {display: flex; flex-wrap: wrap; gap: 25px 10px; margin-top: 20px;}
+.form_01 input[type="checkbox"] {display: none;}
+.form_01 input[type="checkbox"] + label {transition: all 0.5s; border: 1px solid var(--line-color); padding: 12px 40px 8px; border-radius: 50px; cursor: pointer;}
+.form_01 input[type="checkbox"]:checked + label {border: 1px solid var(--point-color); padding: 12px 40px 8px; border-radius: 50px; background: var(--point-color); color: #fff;}
+
+
+
+/* --------------프로젝트 정보입력 - 예산/기간 */
+
+.project_data_1 {display: grid; grid-template-columns: 1fr 1fr; gap: 10px; margin-top: 15px; width: 100%;}
+
+.form_02, .form_03 {display: flex; border: 1px solid var(--line-color); height: 50px; padding: 12px 0 8px 20px;}
+
+.project_data_1 h3 {width: 175px;}
+.project_data_1 select {width: 100%; padding: 0 15px 0 21px; margin-right: 10px; appearance: none; background: url(../images/select_arrow_down.png) no-repeat right 10px center;}
+
+@media (max-width:800px) {
+.project_data_1 { grid-template-columns: 1fr; }
+.form_02, .form_03 {flex-direction: column; height: auto; padding: 12px 20px;}
+.project_data_1 select {width: 100%; padding: 0px; margin-right: 10px;}
+}
+
+/* --------------프로젝트 정보입력- 현재및 참고사이트 */
+
+.form_04, .form_05 {width: 100%; height: 50px; display: flex; border: 1px solid var(--line-color); padding: 12px 0 12px 20px; margin: 5px 0;}
+
+.form_04 h3 {width: 175px;}
+.form_05 h3 {width: 175px;}
+
+.form_04 input[type="text"] , .form_05 input[type="text"] {width: 100%; margin-right: 10px;}
+
+@media (max-width:800px) {
+.form_04, .form_05 {width: 100%; height: auto; flex-direction: column; padding: 12px 20px; }
+}
+
+/* --------------프로젝트 정보입력- 문의내용 */
+
+.form_06 { width: 100%; height: 250px; border: 1px solid var(--line-color); margin: 5px 0; display: flex; padding: 12px 0 12px 20px; margin-bottom: 5px;}
+.form_06 h3 {width: 175px;}
+.form_06 textarea {width: 100%; margin-right: 10px; resize: none; overflow: auto;}
+
+@media (max-width:800px) {
+
+    .form_06 {flex-direction: column; height: 250px; padding: 12px 20px; }
+    .form_06 textarea {height: 100%;}
+}
+
+/* ---------파일입력 */
+.project_data input[type="file"] {display: none;} 
+.project_data input[type="file"] + label {position: relative; display: block; border: 1px solid var(--line-color); width: 100%; height: 50px; color: #999; padding: 15px 20px 10px 20px;} 
+.project_data input[type="file"] + label::after {position: absolute; right: 0; top: 0; display: block; content: "파일선택"; background: var(--point-color); color: #fff; padding: 15px 20px 10px;}
+
+/* --------------의뢰자 데이터*/
+
+.client_data {position: relative;}
+.client_data .asterisk {color: var(--point-color);}
+.client_data p {position: absolute; top: 25px; right: 0;}
+
+.form_07 ul {display: grid; grid-template-columns: 1fr 1fr; gap: 10px; padding: 20px 0;}
+
+.form_07 ul li {display: flex; height: 50px; border: 1px solid var(--line-color); padding: 12px 0 12px 20px;}
+.form_07 ul li h3 {width: 175px;}
+.form_07 ul li input[type="text"] {width: 100%; margin-right: 10px;}
+
+@media (max-width:800px) {
+    .form_07 ul {display: grid; grid-template-columns: 1fr;}
+    .form_07 ul li {display: initial;  height: auto; padding: 12px 20px;}
+    .client_data p {position: absolute; top: 15px; right: 0; font-size: 1.3rem;}
+}
+
+/* -----------개인정보 동의 */
+.form_08 {margin-top: 20px;}
+.form_08 .info {height: 200px; border: 1px solid var(--line-color); overflow: auto; padding: 20px;}
+.form_08 .info p {color: #999; margin-bottom: 20px;}
+
+/* 동의체크 */
+.privacy {margin-bottom: 50px;}
+.form_08 ul {margin: 20px 0 ; display: flex; gap: 40px;}
+.form_08 input[type="radio"] {display: none;}
+.form_08 input[type="radio"] + label {transition: all 0.5s; padding: 5px 0 5px 40px; background: url(../images/checkbox.png) no-repeat 0 center;}
+.form_08 input[type="radio"]:checked + label {transition: all 0.5s; padding: 5px 0 5px 40px; background: url(../images/checkbox_checked.png) no-repeat 0 center;}
+
+@media (max-width:800px) {
+    .privacy {margin-bottom: 30px;}
+}
+
+/* 견적문의 */
+
+.btn {text-align: center;}
+.btn input[type="submit"] {background: var(--point-color); color: #fff; padding: 10px 30px; border-radius: 50px; cursor: pointer;}
